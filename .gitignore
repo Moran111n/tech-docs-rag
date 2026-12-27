@@ -1,0 +1,35 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Logs & OS
+*.log
+logs/
+build/
+dist/
+*.spec
+*.exe
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Only version published documentation and evaluation snapshots
+/docs/*
+!/docs/验收报告.md
+!/docs/results/
+/docs/results/*
+!/docs/results/offline.json
+!/docs/results/sample.json
+*.zip

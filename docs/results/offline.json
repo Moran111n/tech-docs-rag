@@ -1,0 +1,3771 @@
+{
+  "top_k": 5,
+  "embedding": "local_fallback",
+  "embedding_model": "hash-v1",
+  "summaries": {
+    "keyword": {
+      "n": 45,
+      "p95_ms": 20.81,
+      "source_hit@1": 0.2667,
+      "source_hit@3": 0.3556,
+      "source_hit@5": 0.4,
+      "source_mrr@5": 0.3185,
+      "evidence_hit@1": 0.1556,
+      "evidence_hit@3": 0.2444,
+      "evidence_hit@5": 0.3111,
+      "evidence_mrr@5": 0.2144,
+      "fallbacks": 0,
+      "development": {
+        "n": 20,
+        "p95_ms": 20.81,
+        "source_hit@1": 0.2,
+        "source_hit@3": 0.25,
+        "source_hit@5": 0.3,
+        "source_mrr@5": 0.2292,
+        "evidence_hit@1": 0.05,
+        "evidence_hit@3": 0.1,
+        "evidence_hit@5": 0.15,
+        "evidence_mrr@5": 0.085
+      },
+      "acceptance": {
+        "n": 25,
+        "p95_ms": 15.99,
+        "source_hit@1": 0.32,
+        "source_hit@3": 0.44,
+        "source_hit@5": 0.48,
+        "source_mrr@5": 0.39,
+        "evidence_hit@1": 0.24,
+        "evidence_hit@3": 0.36,
+        "evidence_hit@5": 0.44,
+        "evidence_mrr@5": 0.318
+      },
+      "paraphrase": {
+        "n": 10,
+        "p95_ms": 12.43,
+        "source_hit@1": 0.0,
+        "source_hit@3": 0.0,
+        "source_hit@5": 0.0,
+        "source_mrr@5": 0.0,
+        "evidence_hit@1": 0.0,
+        "evidence_hit@3": 0.0,
+        "evidence_hit@5": 0.0,
+        "evidence_mrr@5": 0.0
+      }
+    },
+    "bm25": {
+      "n": 45,
+      "p95_ms": 2.23,
+      "source_hit@1": 0.8667,
+      "source_hit@3": 0.9333,
+      "source_hit@5": 1.0,
+      "source_mrr@5": 0.9144,
+      "evidence_hit@1": 0.5556,
+      "evidence_hit@3": 0.7556,
+      "evidence_hit@5": 0.8667,
+      "evidence_mrr@5": 0.6689,
+      "fallbacks": 0,
+      "development": {
+        "n": 20,
+        "p95_ms": 2.16,
+        "source_hit@1": 0.8,
+        "source_hit@3": 0.95,
+        "source_hit@5": 1.0,
+        "source_mrr@5": 0.885,
+        "evidence_hit@1": 0.35,
+        "evidence_hit@3": 0.6,
+        "evidence_hit@5": 0.75,
+        "evidence_mrr@5": 0.4908
+      },
+      "acceptance": {
+        "n": 25,
+        "p95_ms": 2.23,
+        "source_hit@1": 0.92,
+        "source_hit@3": 0.92,
+        "source_hit@5": 1.0,
+        "source_mrr@5": 0.938,
+        "evidence_hit@1": 0.72,
+        "evidence_hit@3": 0.88,
+        "evidence_hit@5": 0.96,
+        "evidence_mrr@5": 0.8113
+      },
+      "paraphrase": {
+        "n": 10,
+        "p95_ms": 2.1,
+        "source_hit@1": 0.8,
+        "source_hit@3": 0.9,
+        "source_hit@5": 1.0,
+        "source_mrr@5": 0.87,
+        "evidence_hit@1": 0.3,
+        "evidence_hit@3": 0.6,
+        "evidence_hit@5": 0.6,
+        "evidence_mrr@5": 0.4333
+      }
+    },
+    "vector": {
+      "n": 45,
+      "p95_ms": 5.48,
+      "source_hit@1": 0.6889,
+      "source_hit@3": 0.8,
+      "source_hit@5": 0.8444,
+      "source_mrr@5": 0.7507,
+      "evidence_hit@1": 0.4444,
+      "evidence_hit@3": 0.5556,
+      "evidence_hit@5": 0.6222,
+      "evidence_mrr@5": 0.5007,
+      "fallbacks": 0,
+      "development": {
+        "n": 20,
+        "p95_ms": 5.04,
+        "source_hit@1": 0.8,
+        "source_hit@3": 0.9,
+        "source_hit@5": 0.9,
+        "source_mrr@5": 0.85,
+        "evidence_hit@1": 0.35,
+        "evidence_hit@3": 0.45,
+        "evidence_hit@5": 0.55,
+        "evidence_mrr@5": 0.4058
+      },
+      "acceptance": {
+        "n": 25,
+        "p95_ms": 5.48,
+        "source_hit@1": 0.6,
+        "source_hit@3": 0.72,
+        "source_hit@5": 0.8,
+        "source_mrr@5": 0.6713,
+        "evidence_hit@1": 0.52,
+        "evidence_hit@3": 0.64,
+        "evidence_hit@5": 0.68,
+        "evidence_mrr@5": 0.5767
+      },
+      "paraphrase": {
+        "n": 10,
+        "p95_ms": 5.03,
+        "source_hit@1": 0.8,
+        "source_hit@3": 0.9,
+        "source_hit@5": 0.9,
+        "source_mrr@5": 0.85,
+        "evidence_hit@1": 0.4,
+        "evidence_hit@3": 0.4,
+        "evidence_hit@5": 0.6,
+        "evidence_mrr@5": 0.445
+      }
+    },
+    "hybrid_fts": {
+      "n": 45,
+      "p95_ms": 26.42,
+      "source_hit@1": 0.7111,
+      "source_hit@3": 0.9111,
+      "source_hit@5": 0.9556,
+      "source_mrr@5": 0.8137,
+      "evidence_hit@1": 0.5111,
+      "evidence_hit@3": 0.6222,
+      "evidence_hit@5": 0.7333,
+      "evidence_mrr@5": 0.5874,
+      "fallbacks": 0,
+      "development": {
+        "n": 20,
+        "p95_ms": 26.62,
+        "source_hit@1": 0.7,
+        "source_hit@3": 0.9,
+        "source_hit@5": 0.95,
+        "source_mrr@5": 0.81,
+        "evidence_hit@1": 0.3,
+        "evidence_hit@3": 0.45,
+        "evidence_hit@5": 0.55,
+        "evidence_mrr@5": 0.3975
+      },
+      "acceptance": {
+        "n": 25,
+        "p95_ms": 21.7,
+        "source_hit@1": 0.72,
+        "source_hit@3": 0.92,
+        "source_hit@5": 0.96,
+        "source_mrr@5": 0.8167,
+        "evidence_hit@1": 0.68,
+        "evidence_hit@3": 0.76,
+        "evidence_hit@5": 0.88,
+        "evidence_mrr@5": 0.7393
+      },
+      "paraphrase": {
+        "n": 10,
+        "p95_ms": 19.32,
+        "source_hit@1": 0.8,
+        "source_hit@3": 0.9,
+        "source_hit@5": 0.9,
+        "source_mrr@5": 0.85,
+        "evidence_hit@1": 0.4,
+        "evidence_hit@3": 0.4,
+        "evidence_hit@5": 0.6,
+        "evidence_mrr@5": 0.445
+      }
+    },
+    "hybrid": {
+      "n": 45,
+      "p95_ms": 7.62,
+      "source_hit@1": 0.8,
+      "source_hit@3": 0.9778,
+      "source_hit@5": 1.0,
+      "source_mrr@5": 0.8822,
+      "evidence_hit@1": 0.5333,
+      "evidence_hit@3": 0.7333,
+      "evidence_hit@5": 0.7778,
+      "evidence_mrr@5": 0.62,
+      "fallbacks": 0,
+      "development": {
+        "n": 20,
+        "p95_ms": 8.58,
+        "source_hit@1": 0.9,
+        "source_hit@3": 1.0,
+        "source_hit@5": 1.0,
+        "source_mrr@5": 0.9417,
+        "evidence_hit@1": 0.4,
+        "evidence_hit@3": 0.65,
+        "evidence_hit@5": 0.7,
+        "evidence_mrr@5": 0.51
+      },
+      "acceptance": {
+        "n": 25,
+        "p95_ms": 6.98,
+        "source_hit@1": 0.72,
+        "source_hit@3": 0.96,
+        "source_hit@5": 1.0,
+        "source_mrr@5": 0.8347,
+        "evidence_hit@1": 0.64,
+        "evidence_hit@3": 0.8,
+        "evidence_hit@5": 0.84,
+        "evidence_mrr@5": 0.708
+      },
+      "paraphrase": {
+        "n": 10,
+        "p95_ms": 7.62,
+        "source_hit@1": 0.9,
+        "source_hit@3": 1.0,
+        "source_hit@5": 1.0,
+        "source_mrr@5": 0.9333,
+        "evidence_hit@1": 0.4,
+        "evidence_hit@3": 0.6,
+        "evidence_hit@5": 0.6,
+        "evidence_mrr@5": 0.4667
+      }
+    }
+  },
+  "rows": [
+    {
+      "mode": "keyword",
+      "id": "q1",
+      "group": "original",
+      "ms": 17.42,
+      "rerank": "disabled",
+      "top_sources": [
+        "01_quickstart.md.md",
+        "fastapi_rag_architecture.md",
+        "fastapi_rag_architecture.md",
+        "pgvector_tuning_guide.md",
+        "pgvector_tuning_guide.md"
+      ],
+      "source_rank": 4,
+      "evidence_rank": 5
+    },
+    {
+      "mode": "keyword",
+      "id": "q2",
+      "group": "original",
+      "ms": 14.682,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "fastapi_rag_architecture.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "q3",
+      "group": "original",
+      "ms": 12.48,
+      "rerank": "disabled",
+      "top_sources": [
+        "fastapi_rag_architecture.md",
+        "fastapi_rag_architecture.md",
+        "01_quickstart.md.md",
+        "01_quickstart.md.md",
+        "02_error_codes.md.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 2
+    },
+    {
+      "mode": "keyword",
+      "id": "q4",
+      "group": "original",
+      "ms": 20.757,
+      "rerank": "disabled",
+      "top_sources": [
+        "index.md",
+        "first-steps.md",
+        "first-steps.md",
+        "first-steps.md",
+        "index.md"
+      ],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "q5",
+      "group": "original",
+      "ms": 19.762,
+      "rerank": "disabled",
+      "top_sources": [
+        "index.md",
+        "first-steps.md",
+        "first-steps.md",
+        "first-steps.md",
+        "index.md"
+      ],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "q6",
+      "group": "original",
+      "ms": 19.764,
+      "rerank": "disabled",
+      "top_sources": [
+        "handling-errors.md",
+        "index.md",
+        "first-steps.md",
+        "first-steps.md",
+        "first-steps.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "q7",
+      "group": "original",
+      "ms": 21.104,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "request-forms-and-files.md",
+        "request-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "keyword",
+      "id": "q8",
+      "group": "original",
+      "ms": 20.812,
+      "rerank": "disabled",
+      "top_sources": [
+        "index.md",
+        "first-steps.md",
+        "first-steps.md",
+        "first-steps.md",
+        "index.md"
+      ],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "q9",
+      "group": "original",
+      "ms": 20.813,
+      "rerank": "disabled",
+      "top_sources": [
+        "index.md",
+        "first-steps.md",
+        "response-model.md",
+        "response-model.md",
+        "response-model.md"
+      ],
+      "source_rank": 3,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "q10",
+      "group": "original",
+      "ms": 20.574,
+      "rerank": "disabled",
+      "top_sources": [
+        "index.md",
+        "first-steps.md",
+        "stream-json-lines.md",
+        "first-steps.md",
+        "first-steps.md"
+      ],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "zh_q1",
+      "group": "paraphrase",
+      "ms": 12.242,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "zh_q2",
+      "group": "paraphrase",
+      "ms": 12.416,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "zh_q3",
+      "group": "paraphrase",
+      "ms": 12.213,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "zh_q4",
+      "group": "paraphrase",
+      "ms": 11.871,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "zh_q5",
+      "group": "paraphrase",
+      "ms": 12.432,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "zh_q6",
+      "group": "paraphrase",
+      "ms": 11.665,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "zh_q7",
+      "group": "paraphrase",
+      "ms": 11.668,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "zh_q8",
+      "group": "paraphrase",
+      "ms": 11.795,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "zh_q9",
+      "group": "paraphrase",
+      "ms": 11.732,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "zh_q10",
+      "group": "paraphrase",
+      "ms": 11.793,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "t01",
+      "group": "identifier",
+      "ms": 14.451,
+      "rerank": "disabled",
+      "top_sources": [
+        "extra-models.md",
+        "header-params.md",
+        "path-params.md",
+        "extra-models.md",
+        "header-params.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": 5
+    },
+    {
+      "mode": "keyword",
+      "id": "t02",
+      "group": "identifier",
+      "ms": 14.254,
+      "rerank": "disabled",
+      "top_sources": [
+        "testing.md",
+        "first-steps.md",
+        "handling-errors.md",
+        "response-status-code.md",
+        "testing.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "keyword",
+      "id": "t03",
+      "group": "identifier",
+      "ms": 13.482,
+      "rerank": "disabled",
+      "top_sources": [
+        "bigger-applications.md",
+        "bigger-applications.md",
+        "bigger-applications.md",
+        "bigger-applications.md",
+        "bigger-applications.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "keyword",
+      "id": "t04",
+      "group": "identifier",
+      "ms": 12.387,
+      "rerank": "disabled",
+      "top_sources": [
+        "static-files.md",
+        "static-files.md",
+        "bigger-applications.md",
+        "bigger-applications.md",
+        "static-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "keyword",
+      "id": "t05",
+      "group": "identifier",
+      "ms": 15.75,
+      "rerank": "disabled",
+      "top_sources": [
+        "body-updates.md",
+        "extra-models.md",
+        "request-form-models.md",
+        "schema-extra-example.md",
+        "body.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "keyword",
+      "id": "t06",
+      "group": "identifier",
+      "ms": 12.487,
+      "rerank": "disabled",
+      "top_sources": [
+        "extra-data-types.md",
+        "encoder.md",
+        "extra-data-types.md",
+        "encoder.md",
+        "body-updates.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": 2
+    },
+    {
+      "mode": "keyword",
+      "id": "t07",
+      "group": "identifier",
+      "ms": 14.178,
+      "rerank": "disabled",
+      "top_sources": [
+        "query-params-str-validations.md",
+        "query-params-str-validations.md",
+        "path-params-numeric-validations.md",
+        "query-param-models.md",
+        "query-params-str-validations.md"
+      ],
+      "source_rank": 4,
+      "evidence_rank": 4
+    },
+    {
+      "mode": "keyword",
+      "id": "t08",
+      "group": "identifier",
+      "ms": 14.555,
+      "rerank": "disabled",
+      "top_sources": [
+        "path-params.md",
+        "path-params-numeric-validations.md",
+        "path-params-numeric-validations.md",
+        "body-fields.md",
+        "path-params-numeric-validations.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": 2
+    },
+    {
+      "mode": "keyword",
+      "id": "t09",
+      "group": "identifier",
+      "ms": 14.928,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "request-forms-and-files.md",
+        "request-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "t10",
+      "group": "identifier",
+      "ms": 18.903,
+      "rerank": "disabled",
+      "top_sources": [
+        "stream-json-lines.md",
+        "handling-errors.md",
+        "extra-models.md",
+        "request-forms.md",
+        "schema-extra-example.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "keyword",
+      "id": "t11",
+      "group": "natural",
+      "ms": 11.967,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "t12",
+      "group": "natural",
+      "ms": 11.785,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "t13",
+      "group": "natural",
+      "ms": 11.623,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "t14",
+      "group": "natural",
+      "ms": 12.776,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "t15",
+      "group": "natural",
+      "ms": 11.85,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "t16",
+      "group": "natural",
+      "ms": 11.672,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "t17",
+      "group": "natural",
+      "ms": 12.074,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "t18",
+      "group": "natural",
+      "ms": 11.666,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "t19",
+      "group": "natural",
+      "ms": 11.845,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "t20",
+      "group": "natural",
+      "ms": 12.209,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "t21",
+      "group": "contrast",
+      "ms": 11.985,
+      "rerank": "disabled",
+      "top_sources": [],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "t22",
+      "group": "contrast",
+      "ms": 15.989,
+      "rerank": "disabled",
+      "top_sources": [
+        "testing.md",
+        "handling-errors.md",
+        "stream-json-lines.md",
+        "request-forms.md",
+        "schema-extra-example.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "keyword",
+      "id": "t23",
+      "group": "contrast",
+      "ms": 12.953,
+      "rerank": "disabled",
+      "top_sources": [
+        "handling-errors.md",
+        "handling-errors.md",
+        "bigger-applications.md",
+        "bigger-applications.md",
+        "handling-errors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 2
+    },
+    {
+      "mode": "keyword",
+      "id": "t24",
+      "group": "contrast",
+      "ms": 13.925,
+      "rerank": "disabled",
+      "top_sources": [
+        "handling-errors.md",
+        "stream-json-lines.md",
+        "request-forms.md",
+        "schema-extra-example.md",
+        "schema-extra-example.md"
+      ],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "keyword",
+      "id": "t25",
+      "group": "contrast",
+      "ms": 15.464,
+      "rerank": "disabled",
+      "top_sources": [
+        "stream-json-lines.md",
+        "handling-errors.md",
+        "request-forms.md",
+        "schema-extra-example.md",
+        "schema-extra-example.md"
+      ],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "bm25",
+      "id": "q1",
+      "group": "original",
+      "ms": 3.0,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "pgvector_tuning_guide.md",
+        "fastapi_rag_architecture.md",
+        "01_quickstart.md.md",
+        "02_error_codes.md.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "q2",
+      "group": "original",
+      "ms": 2.132,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "pgvector_tuning_guide.md",
+        "fastapi_rag_architecture.md",
+        "03_faq.md.md",
+        "static-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "q3",
+      "group": "original",
+      "ms": 1.775,
+      "rerank": "disabled",
+      "top_sources": [
+        "fastapi_rag_architecture.md",
+        "fastapi_rag_architecture.md",
+        "01_quickstart.md.md",
+        "02_error_codes.md.md",
+        "server-sent-events.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "q4",
+      "group": "original",
+      "ms": 1.79,
+      "rerank": "disabled",
+      "top_sources": [
+        "middleware.md",
+        "cors.md",
+        "cors.md",
+        "cors.md",
+        "cors.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": 3
+    },
+    {
+      "mode": "bm25",
+      "id": "q5",
+      "group": "original",
+      "ms": 1.765,
+      "rerank": "disabled",
+      "top_sources": [
+        "background-tasks.md",
+        "background-tasks.md",
+        "background-tasks.md",
+        "background-tasks.md",
+        "background-tasks.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "bm25",
+      "id": "q6",
+      "group": "original",
+      "ms": 1.899,
+      "rerank": "disabled",
+      "top_sources": [
+        "handling-errors.md",
+        "handling-errors.md",
+        "handling-errors.md",
+        "handling-errors.md",
+        "handling-errors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 5
+    },
+    {
+      "mode": "bm25",
+      "id": "q7",
+      "group": "original",
+      "ms": 1.968,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "request-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 2
+    },
+    {
+      "mode": "bm25",
+      "id": "q8",
+      "group": "original",
+      "ms": 1.726,
+      "rerank": "disabled",
+      "top_sources": [
+        "middleware.md",
+        "middleware.md",
+        "cors.md",
+        "cors.md",
+        "middleware.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 5
+    },
+    {
+      "mode": "bm25",
+      "id": "q9",
+      "group": "original",
+      "ms": 2.156,
+      "rerank": "disabled",
+      "top_sources": [
+        "response-model.md",
+        "response-model.md",
+        "response-model.md",
+        "response-model.md",
+        "response-model.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "q10",
+      "group": "original",
+      "ms": 1.752,
+      "rerank": "disabled",
+      "top_sources": [
+        "stream-json-lines.md",
+        "server-sent-events.md",
+        "server-sent-events.md",
+        "server-sent-events.md",
+        "server-sent-events.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": 4
+    },
+    {
+      "mode": "bm25",
+      "id": "zh_q1",
+      "group": "paraphrase",
+      "ms": 1.746,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "fastapi_rag_architecture.md",
+        "02_error_codes.md.md",
+        "sql-databases.md",
+        "sql-databases.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "zh_q2",
+      "group": "paraphrase",
+      "ms": 1.694,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "pgvector_tuning_guide.md",
+        "pgvector_tuning_guide.md",
+        "fastapi_rag_architecture.md",
+        "pgvector_tuning_guide.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 2
+    },
+    {
+      "mode": "bm25",
+      "id": "zh_q3",
+      "group": "paraphrase",
+      "ms": 1.875,
+      "rerank": "disabled",
+      "top_sources": [
+        "fastapi_rag_architecture.md",
+        "body-updates.md",
+        "body-updates.md",
+        "sql-databases.md",
+        "schema-extra-example.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "zh_q4",
+      "group": "paraphrase",
+      "ms": 1.991,
+      "rerank": "disabled",
+      "top_sources": [
+        "cors.md",
+        "cors.md",
+        "frontend.md",
+        "first-steps.md",
+        "cors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "bm25",
+      "id": "zh_q5",
+      "group": "paraphrase",
+      "ms": 2.105,
+      "rerank": "disabled",
+      "top_sources": [
+        "background-tasks.md",
+        "background-tasks.md",
+        "background-tasks.md",
+        "background-tasks.md",
+        "response-model.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "bm25",
+      "id": "zh_q6",
+      "group": "paraphrase",
+      "ms": 1.662,
+      "rerank": "disabled",
+      "top_sources": [
+        "handling-errors.md",
+        "handling-errors.md",
+        "handling-errors.md",
+        "request-form-models.md",
+        "handling-errors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "bm25",
+      "id": "zh_q7",
+      "group": "paraphrase",
+      "ms": 1.963,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-files.md",
+        "request-files.md",
+        "request-forms-and-files.md",
+        "02_error_codes.md.md",
+        "02_error_codes.md.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 2
+    },
+    {
+      "mode": "bm25",
+      "id": "zh_q8",
+      "group": "paraphrase",
+      "ms": 1.845,
+      "rerank": "disabled",
+      "top_sources": [
+        "handling-errors.md",
+        "body-nested-models.md",
+        "body-multiple-params.md",
+        "body-nested-models.md",
+        "middleware.md"
+      ],
+      "source_rank": 5,
+      "evidence_rank": null
+    },
+    {
+      "mode": "bm25",
+      "id": "zh_q9",
+      "group": "paraphrase",
+      "ms": 1.987,
+      "rerank": "disabled",
+      "top_sources": [
+        "extra-models.md",
+        "response-model.md",
+        "response-model.md",
+        "02_error_codes.md.md",
+        "sql-databases.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": 3
+    },
+    {
+      "mode": "bm25",
+      "id": "zh_q10",
+      "group": "paraphrase",
+      "ms": 1.824,
+      "rerank": "disabled",
+      "top_sources": [
+        "server-sent-events.md",
+        "stream-json-lines.md",
+        "server-sent-events.md",
+        "first-steps.md",
+        "cors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "t01",
+      "group": "identifier",
+      "ms": 2.117,
+      "rerank": "disabled",
+      "top_sources": [
+        "header-params.md",
+        "header-params.md",
+        "03_faq.md.md",
+        "body.md",
+        "response-model.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 2
+    },
+    {
+      "mode": "bm25",
+      "id": "t02",
+      "group": "identifier",
+      "ms": 1.828,
+      "rerank": "disabled",
+      "top_sources": [
+        "testing.md",
+        "testing.md",
+        "handling-errors.md",
+        "testing.md",
+        "handling-errors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 2
+    },
+    {
+      "mode": "bm25",
+      "id": "t03",
+      "group": "identifier",
+      "ms": 1.698,
+      "rerank": "disabled",
+      "top_sources": [
+        "bigger-applications.md",
+        "static-files.md",
+        "handling-errors.md",
+        "frontend.md",
+        "sql-databases.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "t04",
+      "group": "identifier",
+      "ms": 1.836,
+      "rerank": "disabled",
+      "top_sources": [
+        "static-files.md",
+        "static-files.md",
+        "static-files.md",
+        "static-files.md",
+        "static-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "t05",
+      "group": "identifier",
+      "ms": 1.93,
+      "rerank": "disabled",
+      "top_sources": [
+        "body-updates.md",
+        "response-model.md",
+        "response-model.md",
+        "testing.md",
+        "metadata.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "t06",
+      "group": "identifier",
+      "ms": 1.739,
+      "rerank": "disabled",
+      "top_sources": [
+        "encoder.md",
+        "encoder.md",
+        "body-updates.md",
+        "server-sent-events.md",
+        "extra-data-types.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "t07",
+      "group": "identifier",
+      "ms": 1.991,
+      "rerank": "disabled",
+      "top_sources": [
+        "cookie-param-models.md",
+        "header-param-models.md",
+        "header-param-models.md",
+        "query-param-models.md",
+        "cookie-param-models.md"
+      ],
+      "source_rank": 4,
+      "evidence_rank": null
+    },
+    {
+      "mode": "bm25",
+      "id": "t08",
+      "group": "identifier",
+      "ms": 2.081,
+      "rerank": "disabled",
+      "top_sources": [
+        "path-params-numeric-validations.md",
+        "path-params.md",
+        "cors.md",
+        "path-operation-configuration.md",
+        "query-param-models.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "t09",
+      "group": "identifier",
+      "ms": 1.973,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "request-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "t10",
+      "group": "identifier",
+      "ms": 1.844,
+      "rerank": "disabled",
+      "top_sources": [
+        "stream-json-lines.md",
+        "stream-json-lines.md",
+        "server-sent-events.md",
+        "stream-json-lines.md",
+        "request-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 4
+    },
+    {
+      "mode": "bm25",
+      "id": "t11",
+      "group": "natural",
+      "ms": 1.94,
+      "rerank": "disabled",
+      "top_sources": [
+        "response-status-code.md",
+        "response-status-code.md",
+        "handling-errors.md",
+        "response-status-code.md",
+        "sql-databases.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "t12",
+      "group": "natural",
+      "ms": 2.008,
+      "rerank": "disabled",
+      "top_sources": [
+        "response-status-code.md",
+        "response-status-code.md",
+        "handling-errors.md",
+        "response-status-code.md",
+        "response-status-code.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 2
+    },
+    {
+      "mode": "bm25",
+      "id": "t13",
+      "group": "natural",
+      "ms": 2.323,
+      "rerank": "disabled",
+      "top_sources": [
+        "header-params.md",
+        "query-params-str-validations.md",
+        "bigger-applications.md",
+        "cors.md",
+        "cors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "t14",
+      "group": "natural",
+      "ms": 1.905,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-forms.md",
+        "request-forms-and-files.md",
+        "request-files.md",
+        "request-form-models.md",
+        "request-forms.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "t15",
+      "group": "natural",
+      "ms": 2.149,
+      "rerank": "disabled",
+      "top_sources": [
+        "body-updates.md",
+        "sql-databases.md",
+        "sql-databases.md",
+        "extra-data-types.md",
+        "sql-databases.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "t16",
+      "group": "natural",
+      "ms": 1.867,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "request-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "t17",
+      "group": "natural",
+      "ms": 1.808,
+      "rerank": "disabled",
+      "top_sources": [
+        "header-params.md",
+        "header-params.md",
+        "header-param-models.md",
+        "header-params.md",
+        "server-sent-events.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "t18",
+      "group": "natural",
+      "ms": 2.173,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "pgvector_tuning_guide.md",
+        "fastapi_rag_architecture.md",
+        "02_error_codes.md.md",
+        "pgvector_tuning_guide.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "t19",
+      "group": "natural",
+      "ms": 1.938,
+      "rerank": "disabled",
+      "top_sources": [
+        "static-files.md",
+        "path-params.md",
+        "query-params-str-validations.md",
+        "query-params-str-validations.md",
+        "body-fields.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "t20",
+      "group": "natural",
+      "ms": 1.882,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "sql-databases.md",
+        "frontend.md",
+        "pgvector_tuning_guide.md",
+        "pgvector_tuning_guide.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "t21",
+      "group": "contrast",
+      "ms": 1.679,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "fastapi_rag_architecture.md",
+        "sql-databases.md",
+        "02_error_codes.md.md",
+        "response-model.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "t22",
+      "group": "contrast",
+      "ms": 1.878,
+      "rerank": "disabled",
+      "top_sources": [
+        "testing.md",
+        "testing.md",
+        "testing.md",
+        "testing.md",
+        "body.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 3
+    },
+    {
+      "mode": "bm25",
+      "id": "t23",
+      "group": "contrast",
+      "ms": 1.841,
+      "rerank": "disabled",
+      "top_sources": [
+        "testing.md",
+        "sql-databases.md",
+        "bigger-applications.md",
+        "testing.md",
+        "handling-errors.md"
+      ],
+      "source_rank": 5,
+      "evidence_rank": 5
+    },
+    {
+      "mode": "bm25",
+      "id": "t24",
+      "group": "contrast",
+      "ms": 2.228,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-forms-and-files.md",
+        "request-files.md",
+        "request-forms.md",
+        "request-forms.md",
+        "request-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "bm25",
+      "id": "t25",
+      "group": "contrast",
+      "ms": 2.014,
+      "rerank": "disabled",
+      "top_sources": [
+        "server-sent-events.md",
+        "stream-json-lines.md",
+        "request-forms.md",
+        "request-files.md",
+        "first-steps.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "q1",
+      "group": "original",
+      "ms": 5.882,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "fastapi_rag_architecture.md",
+        "pgvector_tuning_guide.md",
+        "extra-models.md",
+        "extra-models.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "q2",
+      "group": "original",
+      "ms": 5.041,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "pgvector_tuning_guide.md",
+        "stream-json-lines.md",
+        "first-steps.md",
+        "server-sent-events.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "q3",
+      "group": "original",
+      "ms": 4.795,
+      "rerank": "disabled",
+      "top_sources": [
+        "fastapi_rag_architecture.md",
+        "path-params.md",
+        "request-files.md",
+        "schema-extra-example.md",
+        "path-operation-configuration.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "q4",
+      "group": "original",
+      "ms": 4.691,
+      "rerank": "disabled",
+      "top_sources": [
+        "middleware.md",
+        "bigger-applications.md",
+        "first-steps.md",
+        "metadata.md",
+        "metadata.md"
+      ],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "vector",
+      "id": "q5",
+      "group": "original",
+      "ms": 4.858,
+      "rerank": "disabled",
+      "top_sources": [
+        "background-tasks.md",
+        "background-tasks.md",
+        "background-tasks.md",
+        "background-tasks.md",
+        "background-tasks.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "vector",
+      "id": "q6",
+      "group": "original",
+      "ms": 4.781,
+      "rerank": "disabled",
+      "top_sources": [
+        "handling-errors.md",
+        "handling-errors.md",
+        "handling-errors.md",
+        "handling-errors.md",
+        "handling-errors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "vector",
+      "id": "q7",
+      "group": "original",
+      "ms": 4.442,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-files.md",
+        "request-forms-and-files.md",
+        "request-files.md",
+        "02_error_codes.md.md",
+        "request-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 3
+    },
+    {
+      "mode": "vector",
+      "id": "q8",
+      "group": "original",
+      "ms": 4.955,
+      "rerank": "disabled",
+      "top_sources": [
+        "cors.md",
+        "middleware.md",
+        "cors.md",
+        "middleware.md",
+        "header-params.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": null
+    },
+    {
+      "mode": "vector",
+      "id": "q9",
+      "group": "original",
+      "ms": 4.553,
+      "rerank": "disabled",
+      "top_sources": [
+        "response-model.md",
+        "response-model.md",
+        "response-model.md",
+        "response-model.md",
+        "response-model.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 3
+    },
+    {
+      "mode": "vector",
+      "id": "q10",
+      "group": "original",
+      "ms": 4.559,
+      "rerank": "disabled",
+      "top_sources": [
+        "server-sent-events.md",
+        "path-operation-configuration.md",
+        "handling-errors.md",
+        "response-status-code.md",
+        "server-sent-events.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "vector",
+      "id": "zh_q1",
+      "group": "paraphrase",
+      "ms": 4.361,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "fastapi_rag_architecture.md",
+        "schema-extra-example.md",
+        "schema-extra-example.md",
+        "02_error_codes.md.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "zh_q2",
+      "group": "paraphrase",
+      "ms": 4.808,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "pgvector_tuning_guide.md",
+        "query-param-models.md",
+        "pgvector_tuning_guide.md",
+        "query-param-models.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "zh_q3",
+      "group": "paraphrase",
+      "ms": 4.681,
+      "rerank": "disabled",
+      "top_sources": [
+        "fastapi_rag_architecture.md",
+        "sql-databases.md",
+        "bigger-applications.md",
+        "fastapi_rag_architecture.md",
+        "sql-databases.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "zh_q4",
+      "group": "paraphrase",
+      "ms": 4.543,
+      "rerank": "disabled",
+      "top_sources": [
+        "cors.md",
+        "first-steps.md",
+        "cors.md",
+        "frontend.md",
+        "frontend.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "vector",
+      "id": "zh_q5",
+      "group": "paraphrase",
+      "ms": 4.635,
+      "rerank": "disabled",
+      "top_sources": [
+        "background-tasks.md",
+        "response-model.md",
+        "request-form-models.md",
+        "handling-errors.md",
+        "server-sent-events.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "vector",
+      "id": "zh_q6",
+      "group": "paraphrase",
+      "ms": 4.929,
+      "rerank": "disabled",
+      "top_sources": [
+        "handling-errors.md",
+        "handling-errors.md",
+        "path-operation-configuration.md",
+        "handling-errors.md",
+        "cors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "vector",
+      "id": "zh_q7",
+      "group": "paraphrase",
+      "ms": 4.434,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-files.md",
+        "request-forms-and-files.md",
+        "02_error_codes.md.md",
+        "request-files.md",
+        "request-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 4
+    },
+    {
+      "mode": "vector",
+      "id": "zh_q8",
+      "group": "paraphrase",
+      "ms": 4.461,
+      "rerank": "disabled",
+      "top_sources": [
+        "body-multiple-params.md",
+        "cors.md",
+        "handling-errors.md",
+        "header-params.md",
+        "cors.md"
+      ],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "vector",
+      "id": "zh_q9",
+      "group": "paraphrase",
+      "ms": 5.025,
+      "rerank": "disabled",
+      "top_sources": [
+        "02_error_codes.md.md",
+        "response-model.md",
+        "response-model.md",
+        "extra-models.md",
+        "response-model.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": 5
+    },
+    {
+      "mode": "vector",
+      "id": "zh_q10",
+      "group": "paraphrase",
+      "ms": 4.616,
+      "rerank": "disabled",
+      "top_sources": [
+        "server-sent-events.md",
+        "stream-json-lines.md",
+        "server-sent-events.md",
+        "first-steps.md",
+        "cors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "t01",
+      "group": "identifier",
+      "ms": 4.332,
+      "rerank": "disabled",
+      "top_sources": [
+        "encoder.md",
+        "03_faq.md.md",
+        "request-forms-and-files.md",
+        "handling-errors.md",
+        "sql-databases.md"
+      ],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "vector",
+      "id": "t02",
+      "group": "identifier",
+      "ms": 5.2,
+      "rerank": "disabled",
+      "top_sources": [
+        "handling-errors.md",
+        "testing.md",
+        "header-param-models.md",
+        "static-files.md",
+        "background-tasks.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": null
+    },
+    {
+      "mode": "vector",
+      "id": "t03",
+      "group": "identifier",
+      "ms": 4.821,
+      "rerank": "disabled",
+      "top_sources": [
+        "static-files.md",
+        "first-steps.md",
+        "handling-errors.md",
+        "frontend.md",
+        "frontend.md"
+      ],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "vector",
+      "id": "t04",
+      "group": "identifier",
+      "ms": 4.778,
+      "rerank": "disabled",
+      "top_sources": [
+        "static-files.md",
+        "static-files.md",
+        "bigger-applications.md",
+        "bigger-applications.md",
+        "frontend.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "t05",
+      "group": "identifier",
+      "ms": 5.509,
+      "rerank": "disabled",
+      "top_sources": [
+        "body-updates.md",
+        "response-model.md",
+        "first-steps.md",
+        "request-files.md",
+        "stream-json-lines.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "t06",
+      "group": "identifier",
+      "ms": 4.554,
+      "rerank": "disabled",
+      "top_sources": [
+        "body-nested-models.md",
+        "response-model.md",
+        "extra-models.md",
+        "body-nested-models.md",
+        "response-model.md"
+      ],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "vector",
+      "id": "t07",
+      "group": "identifier",
+      "ms": 4.744,
+      "rerank": "disabled",
+      "top_sources": [
+        "cookie-param-models.md",
+        "query-param-models.md",
+        "cookie-params.md",
+        "header-param-models.md",
+        "query-param-models.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": 2
+    },
+    {
+      "mode": "vector",
+      "id": "t08",
+      "group": "identifier",
+      "ms": 4.56,
+      "rerank": "disabled",
+      "top_sources": [
+        "cors.md",
+        "query-params-str-validations.md",
+        "background-tasks.md",
+        "schema-extra-example.md",
+        "server-sent-events.md"
+      ],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "vector",
+      "id": "t09",
+      "group": "identifier",
+      "ms": 5.484,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-files.md",
+        "request-files.md",
+        "body-fields.md",
+        "request-files.md",
+        "bigger-applications.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "t10",
+      "group": "identifier",
+      "ms": 4.681,
+      "rerank": "disabled",
+      "top_sources": [
+        "stream-json-lines.md",
+        "path-operation-configuration.md",
+        "stream-json-lines.md",
+        "stream-json-lines.md",
+        "cors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 3
+    },
+    {
+      "mode": "vector",
+      "id": "t11",
+      "group": "natural",
+      "ms": 4.579,
+      "rerank": "disabled",
+      "top_sources": [
+        "sql-databases.md",
+        "first-steps.md",
+        "response-status-code.md",
+        "response-status-code.md",
+        "sql-databases.md"
+      ],
+      "source_rank": 3,
+      "evidence_rank": 3
+    },
+    {
+      "mode": "vector",
+      "id": "t12",
+      "group": "natural",
+      "ms": 4.712,
+      "rerank": "disabled",
+      "top_sources": [
+        "response-status-code.md",
+        "response-status-code.md",
+        "cors.md",
+        "body.md",
+        "handling-errors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "t13",
+      "group": "natural",
+      "ms": 4.552,
+      "rerank": "disabled",
+      "top_sources": [
+        "header-params.md",
+        "cors.md",
+        "cors.md",
+        "encoder.md",
+        "body-multiple-params.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "t14",
+      "group": "natural",
+      "ms": 4.349,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-forms.md",
+        "request-forms.md",
+        "request-forms.md",
+        "request-files.md",
+        "request-forms-and-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "t15",
+      "group": "natural",
+      "ms": 4.667,
+      "rerank": "disabled",
+      "top_sources": [
+        "body-updates.md",
+        "sql-databases.md",
+        "schema-extra-example.md",
+        "extra-data-types.md",
+        "request-form-models.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "t16",
+      "group": "natural",
+      "ms": 4.548,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "02_error_codes.md.md",
+        "request-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "t17",
+      "group": "natural",
+      "ms": 4.531,
+      "rerank": "disabled",
+      "top_sources": [
+        "header-params.md",
+        "header-param-models.md",
+        "header-params.md",
+        "body-multiple-params.md",
+        "query-params.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "t18",
+      "group": "natural",
+      "ms": 4.755,
+      "rerank": "disabled",
+      "top_sources": [
+        "query-param-models.md",
+        "header-params.md",
+        "query-params.md",
+        "pgvector_tuning_guide.md",
+        "query-param-models.md"
+      ],
+      "source_rank": 4,
+      "evidence_rank": 4
+    },
+    {
+      "mode": "vector",
+      "id": "t19",
+      "group": "natural",
+      "ms": 5.462,
+      "rerank": "disabled",
+      "top_sources": [
+        "static-files.md",
+        "bigger-applications.md",
+        "cookie-param-models.md",
+        "body.md",
+        "frontend.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "t20",
+      "group": "natural",
+      "ms": 5.067,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "sql-databases.md",
+        "background-tasks.md",
+        "frontend.md",
+        "query-params.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "t21",
+      "group": "contrast",
+      "ms": 4.844,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "response-model.md",
+        "response-model.md",
+        "extra-models.md",
+        "body-fields.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "vector",
+      "id": "t22",
+      "group": "contrast",
+      "ms": 4.69,
+      "rerank": "disabled",
+      "top_sources": [
+        "body.md",
+        "body-multiple-params.md",
+        "body.md",
+        "header-params.md",
+        "request-forms.md"
+      ],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "vector",
+      "id": "t23",
+      "group": "contrast",
+      "ms": 4.567,
+      "rerank": "disabled",
+      "top_sources": [
+        "response-model.md",
+        "query-params-str-validations.md",
+        "response-model.md",
+        "response-model.md",
+        "handling-errors.md"
+      ],
+      "source_rank": 5,
+      "evidence_rank": null
+    },
+    {
+      "mode": "vector",
+      "id": "t24",
+      "group": "contrast",
+      "ms": 4.797,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-forms-and-files.md",
+        "request-files.md",
+        "request-files.md",
+        "request-forms-and-files.md",
+        "request-forms.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "vector",
+      "id": "t25",
+      "group": "contrast",
+      "ms": 5.281,
+      "rerank": "disabled",
+      "top_sources": [
+        "server-sent-events.md",
+        "body-nested-models.md",
+        "response-model.md",
+        "path-params.md",
+        "response-model.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "q1",
+      "group": "original",
+      "ms": 22.86,
+      "rerank": "disabled",
+      "top_sources": [
+        "fastapi_rag_architecture.md",
+        "pgvector_tuning_guide.md",
+        "pgvector_tuning_guide.md",
+        "01_quickstart.md.md",
+        "fastapi_rag_architecture.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": 2
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "q2",
+      "group": "original",
+      "ms": 17.998,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "pgvector_tuning_guide.md",
+        "fastapi_rag_architecture.md",
+        "stream-json-lines.md",
+        "first-steps.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 2
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "q3",
+      "group": "original",
+      "ms": 17.069,
+      "rerank": "disabled",
+      "top_sources": [
+        "fastapi_rag_architecture.md",
+        "fastapi_rag_architecture.md",
+        "path-params.md",
+        "request-files.md",
+        "01_quickstart.md.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "q4",
+      "group": "original",
+      "ms": 25.518,
+      "rerank": "disabled",
+      "top_sources": [
+        "first-steps.md",
+        "cors.md",
+        "bigger-applications.md",
+        "cors.md",
+        "frontend.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": 2
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "q5",
+      "group": "original",
+      "ms": 25.618,
+      "rerank": "disabled",
+      "top_sources": [
+        "first-steps.md",
+        "background-tasks.md",
+        "background-tasks.md",
+        "index.md",
+        "background-tasks.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "q6",
+      "group": "original",
+      "ms": 25.39,
+      "rerank": "disabled",
+      "top_sources": [
+        "handling-errors.md",
+        "frontend.md",
+        "handling-errors.md",
+        "index.md",
+        "handling-errors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "q7",
+      "group": "original",
+      "ms": 26.616,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "request-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "q8",
+      "group": "original",
+      "ms": 26.419,
+      "rerank": "disabled",
+      "top_sources": [
+        "first-steps.md",
+        "testing.md",
+        "cors.md",
+        "index.md",
+        "middleware.md"
+      ],
+      "source_rank": 5,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "q9",
+      "group": "original",
+      "ms": 25.706,
+      "rerank": "disabled",
+      "top_sources": [
+        "response-model.md",
+        "response-model.md",
+        "index.md",
+        "response-model.md",
+        "first-steps.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "q10",
+      "group": "original",
+      "ms": 27.498,
+      "rerank": "disabled",
+      "top_sources": [
+        "server-sent-events.md",
+        "response-model.md",
+        "server-sent-events.md",
+        "index.md",
+        "path-operation-configuration.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "zh_q1",
+      "group": "paraphrase",
+      "ms": 17.211,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "fastapi_rag_architecture.md",
+        "schema-extra-example.md",
+        "schema-extra-example.md",
+        "02_error_codes.md.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "zh_q2",
+      "group": "paraphrase",
+      "ms": 17.545,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "pgvector_tuning_guide.md",
+        "query-param-models.md",
+        "pgvector_tuning_guide.md",
+        "query-param-models.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "zh_q3",
+      "group": "paraphrase",
+      "ms": 16.896,
+      "rerank": "disabled",
+      "top_sources": [
+        "fastapi_rag_architecture.md",
+        "sql-databases.md",
+        "bigger-applications.md",
+        "fastapi_rag_architecture.md",
+        "sql-databases.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "zh_q4",
+      "group": "paraphrase",
+      "ms": 16.436,
+      "rerank": "disabled",
+      "top_sources": [
+        "cors.md",
+        "first-steps.md",
+        "cors.md",
+        "frontend.md",
+        "frontend.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "zh_q5",
+      "group": "paraphrase",
+      "ms": 16.705,
+      "rerank": "disabled",
+      "top_sources": [
+        "background-tasks.md",
+        "response-model.md",
+        "request-form-models.md",
+        "handling-errors.md",
+        "server-sent-events.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "zh_q6",
+      "group": "paraphrase",
+      "ms": 17.323,
+      "rerank": "disabled",
+      "top_sources": [
+        "handling-errors.md",
+        "handling-errors.md",
+        "path-operation-configuration.md",
+        "handling-errors.md",
+        "cors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "zh_q7",
+      "group": "paraphrase",
+      "ms": 19.323,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-files.md",
+        "request-forms-and-files.md",
+        "02_error_codes.md.md",
+        "request-files.md",
+        "request-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 4
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "zh_q8",
+      "group": "paraphrase",
+      "ms": 18.107,
+      "rerank": "disabled",
+      "top_sources": [
+        "body-multiple-params.md",
+        "cors.md",
+        "handling-errors.md",
+        "header-params.md",
+        "cors.md"
+      ],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "zh_q9",
+      "group": "paraphrase",
+      "ms": 17.161,
+      "rerank": "disabled",
+      "top_sources": [
+        "02_error_codes.md.md",
+        "response-model.md",
+        "response-model.md",
+        "extra-models.md",
+        "response-model.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": 5
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "zh_q10",
+      "group": "paraphrase",
+      "ms": 17.15,
+      "rerank": "disabled",
+      "top_sources": [
+        "server-sent-events.md",
+        "stream-json-lines.md",
+        "server-sent-events.md",
+        "first-steps.md",
+        "cors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t01",
+      "group": "identifier",
+      "ms": 19.846,
+      "rerank": "disabled",
+      "top_sources": [
+        "extra-models.md",
+        "header-params.md",
+        "header-param-models.md",
+        "encoder.md",
+        "extra-models.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t02",
+      "group": "identifier",
+      "ms": 18.37,
+      "rerank": "disabled",
+      "top_sources": [
+        "handling-errors.md",
+        "testing.md",
+        "testing.md",
+        "first-steps.md",
+        "header-param-models.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": 2
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t03",
+      "group": "identifier",
+      "ms": 19.091,
+      "rerank": "disabled",
+      "top_sources": [
+        "static-files.md",
+        "frontend.md",
+        "bigger-applications.md",
+        "frontend.md",
+        "bigger-applications.md"
+      ],
+      "source_rank": 3,
+      "evidence_rank": 5
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t04",
+      "group": "identifier",
+      "ms": 18.655,
+      "rerank": "disabled",
+      "top_sources": [
+        "static-files.md",
+        "bigger-applications.md",
+        "static-files.md",
+        "bigger-applications.md",
+        "static-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t05",
+      "group": "identifier",
+      "ms": 21.679,
+      "rerank": "disabled",
+      "top_sources": [
+        "body-updates.md",
+        "extra-models.md",
+        "request-forms.md",
+        "body-fields.md",
+        "response-model.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t06",
+      "group": "identifier",
+      "ms": 17.851,
+      "rerank": "disabled",
+      "top_sources": [
+        "encoder.md",
+        "server-sent-events.md",
+        "body-nested-models.md",
+        "extra-data-types.md",
+        "response-model.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t07",
+      "group": "identifier",
+      "ms": 20.167,
+      "rerank": "disabled",
+      "top_sources": [
+        "cookie-param-models.md",
+        "query-params-str-validations.md",
+        "query-params-str-validations.md",
+        "cookie-params.md",
+        "query-params-str-validations.md"
+      ],
+      "source_rank": null,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t08",
+      "group": "identifier",
+      "ms": 20.097,
+      "rerank": "disabled",
+      "top_sources": [
+        "path-params-numeric-validations.md",
+        "schema-extra-example.md",
+        "body-fields.md",
+        "cors.md",
+        "path-params.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t09",
+      "group": "identifier",
+      "ms": 20.925,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "request-forms-and-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t10",
+      "group": "identifier",
+      "ms": 21.704,
+      "rerank": "disabled",
+      "top_sources": [
+        "stream-json-lines.md",
+        "stream-json-lines.md",
+        "handling-errors.md",
+        "stream-json-lines.md",
+        "path-operation-configuration.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t11",
+      "group": "natural",
+      "ms": 17.489,
+      "rerank": "disabled",
+      "top_sources": [
+        "sql-databases.md",
+        "first-steps.md",
+        "response-status-code.md",
+        "response-status-code.md",
+        "sql-databases.md"
+      ],
+      "source_rank": 3,
+      "evidence_rank": 3
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t12",
+      "group": "natural",
+      "ms": 16.974,
+      "rerank": "disabled",
+      "top_sources": [
+        "response-status-code.md",
+        "response-status-code.md",
+        "cors.md",
+        "body.md",
+        "handling-errors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t13",
+      "group": "natural",
+      "ms": 16.77,
+      "rerank": "disabled",
+      "top_sources": [
+        "header-params.md",
+        "cors.md",
+        "cors.md",
+        "encoder.md",
+        "body-multiple-params.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t14",
+      "group": "natural",
+      "ms": 16.554,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-forms.md",
+        "request-forms.md",
+        "request-forms.md",
+        "request-files.md",
+        "request-forms-and-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t15",
+      "group": "natural",
+      "ms": 20.274,
+      "rerank": "disabled",
+      "top_sources": [
+        "body-updates.md",
+        "sql-databases.md",
+        "schema-extra-example.md",
+        "extra-data-types.md",
+        "request-form-models.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t16",
+      "group": "natural",
+      "ms": 17.35,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "02_error_codes.md.md",
+        "request-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t17",
+      "group": "natural",
+      "ms": 16.902,
+      "rerank": "disabled",
+      "top_sources": [
+        "header-params.md",
+        "header-param-models.md",
+        "header-params.md",
+        "body-multiple-params.md",
+        "query-params.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t18",
+      "group": "natural",
+      "ms": 16.852,
+      "rerank": "disabled",
+      "top_sources": [
+        "query-param-models.md",
+        "header-params.md",
+        "query-params.md",
+        "pgvector_tuning_guide.md",
+        "query-param-models.md"
+      ],
+      "source_rank": 4,
+      "evidence_rank": 4
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t19",
+      "group": "natural",
+      "ms": 18.383,
+      "rerank": "disabled",
+      "top_sources": [
+        "static-files.md",
+        "bigger-applications.md",
+        "cookie-param-models.md",
+        "body.md",
+        "frontend.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t20",
+      "group": "natural",
+      "ms": 16.552,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "sql-databases.md",
+        "background-tasks.md",
+        "frontend.md",
+        "query-params.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t21",
+      "group": "contrast",
+      "ms": 17.084,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "response-model.md",
+        "response-model.md",
+        "extra-models.md",
+        "body-fields.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t22",
+      "group": "contrast",
+      "ms": 21.148,
+      "rerank": "disabled",
+      "top_sources": [
+        "testing.md",
+        "request-forms.md",
+        "header-params.md",
+        "request-files.md",
+        "body.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t23",
+      "group": "contrast",
+      "ms": 21.885,
+      "rerank": "disabled",
+      "top_sources": [
+        "handling-errors.md",
+        "response-model.md",
+        "handling-errors.md",
+        "query-params-str-validations.md",
+        "handling-errors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 5
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t24",
+      "group": "contrast",
+      "ms": 20.92,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-forms.md",
+        "request-forms-and-files.md",
+        "handling-errors.md",
+        "request-files.md",
+        "stream-json-lines.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid_fts",
+      "id": "t25",
+      "group": "contrast",
+      "ms": 21.245,
+      "rerank": "disabled",
+      "top_sources": [
+        "server-sent-events.md",
+        "stream-json-lines.md",
+        "body-nested-models.md",
+        "handling-errors.md",
+        "response-model.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "q1",
+      "group": "original",
+      "ms": 8.799,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "fastapi_rag_architecture.md",
+        "pgvector_tuning_guide.md",
+        "02_error_codes.md.md",
+        "extra-models.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "q2",
+      "group": "original",
+      "ms": 7.142,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "pgvector_tuning_guide.md",
+        "03_faq.md.md",
+        "stream-json-lines.md",
+        "fastapi_rag_architecture.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "q3",
+      "group": "original",
+      "ms": 7.031,
+      "rerank": "disabled",
+      "top_sources": [
+        "fastapi_rag_architecture.md",
+        "path-params.md",
+        "request-files.md",
+        "schema-extra-example.md",
+        "server-sent-events.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "q4",
+      "group": "original",
+      "ms": 7.357,
+      "rerank": "disabled",
+      "top_sources": [
+        "middleware.md",
+        "cors.md",
+        "cors.md",
+        "first-steps.md",
+        "bigger-applications.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": 2
+    },
+    {
+      "mode": "hybrid",
+      "id": "q5",
+      "group": "original",
+      "ms": 6.868,
+      "rerank": "disabled",
+      "top_sources": [
+        "background-tasks.md",
+        "background-tasks.md",
+        "background-tasks.md",
+        "background-tasks.md",
+        "background-tasks.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid",
+      "id": "q6",
+      "group": "original",
+      "ms": 8.584,
+      "rerank": "disabled",
+      "top_sources": [
+        "handling-errors.md",
+        "handling-errors.md",
+        "handling-errors.md",
+        "handling-errors.md",
+        "handling-errors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid",
+      "id": "q7",
+      "group": "original",
+      "ms": 6.931,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "request-forms-and-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 2
+    },
+    {
+      "mode": "hybrid",
+      "id": "q8",
+      "group": "original",
+      "ms": 6.499,
+      "rerank": "disabled",
+      "top_sources": [
+        "middleware.md",
+        "middleware.md",
+        "cors.md",
+        "cors.md",
+        "middleware.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 5
+    },
+    {
+      "mode": "hybrid",
+      "id": "q9",
+      "group": "original",
+      "ms": 6.51,
+      "rerank": "disabled",
+      "top_sources": [
+        "response-model.md",
+        "response-model.md",
+        "response-model.md",
+        "response-model.md",
+        "response-model.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "q10",
+      "group": "original",
+      "ms": 7.132,
+      "rerank": "disabled",
+      "top_sources": [
+        "server-sent-events.md",
+        "server-sent-events.md",
+        "server-sent-events.md",
+        "server-sent-events.md",
+        "stream-json-lines.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 3
+    },
+    {
+      "mode": "hybrid",
+      "id": "zh_q1",
+      "group": "paraphrase",
+      "ms": 7.187,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "fastapi_rag_architecture.md",
+        "02_error_codes.md.md",
+        "pgvector_tuning_guide.md",
+        "query-params-str-validations.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "zh_q2",
+      "group": "paraphrase",
+      "ms": 7.4,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "pgvector_tuning_guide.md",
+        "pgvector_tuning_guide.md",
+        "testing.md",
+        "body.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "zh_q3",
+      "group": "paraphrase",
+      "ms": 6.806,
+      "rerank": "disabled",
+      "top_sources": [
+        "fastapi_rag_architecture.md",
+        "sql-databases.md",
+        "body-updates.md",
+        "body-updates.md",
+        "pgvector_tuning_guide.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "zh_q4",
+      "group": "paraphrase",
+      "ms": 6.979,
+      "rerank": "disabled",
+      "top_sources": [
+        "cors.md",
+        "cors.md",
+        "first-steps.md",
+        "frontend.md",
+        "cors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid",
+      "id": "zh_q5",
+      "group": "paraphrase",
+      "ms": 7.624,
+      "rerank": "disabled",
+      "top_sources": [
+        "background-tasks.md",
+        "response-model.md",
+        "background-tasks.md",
+        "response-status-code.md",
+        "handling-errors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid",
+      "id": "zh_q6",
+      "group": "paraphrase",
+      "ms": 7.044,
+      "rerank": "disabled",
+      "top_sources": [
+        "handling-errors.md",
+        "handling-errors.md",
+        "handling-errors.md",
+        "handling-errors.md",
+        "path-params-numeric-validations.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid",
+      "id": "zh_q7",
+      "group": "paraphrase",
+      "ms": 6.675,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-files.md",
+        "request-forms-and-files.md",
+        "request-files.md",
+        "02_error_codes.md.md",
+        "request-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 3
+    },
+    {
+      "mode": "hybrid",
+      "id": "zh_q8",
+      "group": "paraphrase",
+      "ms": 7.034,
+      "rerank": "disabled",
+      "top_sources": [
+        "body-multiple-params.md",
+        "handling-errors.md",
+        "middleware.md",
+        "cors.md",
+        "body-multiple-params.md"
+      ],
+      "source_rank": 3,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid",
+      "id": "zh_q9",
+      "group": "paraphrase",
+      "ms": 6.975,
+      "rerank": "disabled",
+      "top_sources": [
+        "response-model.md",
+        "02_error_codes.md.md",
+        "response-model.md",
+        "extra-models.md",
+        "sql-databases.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 3
+    },
+    {
+      "mode": "hybrid",
+      "id": "zh_q10",
+      "group": "paraphrase",
+      "ms": 6.266,
+      "rerank": "disabled",
+      "top_sources": [
+        "server-sent-events.md",
+        "stream-json-lines.md",
+        "server-sent-events.md",
+        "first-steps.md",
+        "cors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "t01",
+      "group": "identifier",
+      "ms": 7.189,
+      "rerank": "disabled",
+      "top_sources": [
+        "03_faq.md.md",
+        "header-params.md",
+        "query-params.md",
+        "encoder.md",
+        "header-params.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": 5
+    },
+    {
+      "mode": "hybrid",
+      "id": "t02",
+      "group": "identifier",
+      "ms": 6.673,
+      "rerank": "disabled",
+      "top_sources": [
+        "testing.md",
+        "handling-errors.md",
+        "handling-errors.md",
+        "stream-json-lines.md",
+        "header-param-models.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid",
+      "id": "t03",
+      "group": "identifier",
+      "ms": 6.983,
+      "rerank": "disabled",
+      "top_sources": [
+        "static-files.md",
+        "sql-databases.md",
+        "frontend.md",
+        "frontend.md",
+        "bigger-applications.md"
+      ],
+      "source_rank": 5,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid",
+      "id": "t04",
+      "group": "identifier",
+      "ms": 6.779,
+      "rerank": "disabled",
+      "top_sources": [
+        "static-files.md",
+        "static-files.md",
+        "bigger-applications.md",
+        "static-files.md",
+        "bigger-applications.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "t05",
+      "group": "identifier",
+      "ms": 6.885,
+      "rerank": "disabled",
+      "top_sources": [
+        "body-updates.md",
+        "response-model.md",
+        "testing.md",
+        "body-updates.md",
+        "response-model.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "t06",
+      "group": "identifier",
+      "ms": 6.723,
+      "rerank": "disabled",
+      "top_sources": [
+        "encoder.md",
+        "server-sent-events.md",
+        "response-model.md",
+        "response-model.md",
+        "body-nested-models.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "t07",
+      "group": "identifier",
+      "ms": 6.827,
+      "rerank": "disabled",
+      "top_sources": [
+        "cookie-param-models.md",
+        "header-param-models.md",
+        "query-param-models.md",
+        "query-param-models.md",
+        "query-param-models.md"
+      ],
+      "source_rank": 3,
+      "evidence_rank": 3
+    },
+    {
+      "mode": "hybrid",
+      "id": "t08",
+      "group": "identifier",
+      "ms": 6.792,
+      "rerank": "disabled",
+      "top_sources": [
+        "cors.md",
+        "query-params-str-validations.md",
+        "path-params-numeric-validations.md",
+        "body-fields.md",
+        "schema-extra-example.md"
+      ],
+      "source_rank": 3,
+      "evidence_rank": 3
+    },
+    {
+      "mode": "hybrid",
+      "id": "t09",
+      "group": "identifier",
+      "ms": 6.466,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "request-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "t10",
+      "group": "identifier",
+      "ms": 6.628,
+      "rerank": "disabled",
+      "top_sources": [
+        "stream-json-lines.md",
+        "stream-json-lines.md",
+        "stream-json-lines.md",
+        "path-operation-configuration.md",
+        "path-params.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 3
+    },
+    {
+      "mode": "hybrid",
+      "id": "t11",
+      "group": "natural",
+      "ms": 6.454,
+      "rerank": "disabled",
+      "top_sources": [
+        "response-status-code.md",
+        "sql-databases.md",
+        "response-status-code.md",
+        "response-status-code.md",
+        "sql-databases.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "t12",
+      "group": "natural",
+      "ms": 6.461,
+      "rerank": "disabled",
+      "top_sources": [
+        "response-status-code.md",
+        "response-status-code.md",
+        "body.md",
+        "response-status-code.md",
+        "response-status-code.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "t13",
+      "group": "natural",
+      "ms": 6.746,
+      "rerank": "disabled",
+      "top_sources": [
+        "header-params.md",
+        "cors.md",
+        "cors.md",
+        "bigger-applications.md",
+        "cors.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "t14",
+      "group": "natural",
+      "ms": 6.517,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-forms.md",
+        "request-forms.md",
+        "request-forms-and-files.md",
+        "request-forms.md",
+        "request-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "t15",
+      "group": "natural",
+      "ms": 6.68,
+      "rerank": "disabled",
+      "top_sources": [
+        "body-updates.md",
+        "sql-databases.md",
+        "extra-data-types.md",
+        "schema-extra-example.md",
+        "request-form-models.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "t16",
+      "group": "natural",
+      "ms": 6.48,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "request-files.md",
+        "02_error_codes.md.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "t17",
+      "group": "natural",
+      "ms": 6.632,
+      "rerank": "disabled",
+      "top_sources": [
+        "header-params.md",
+        "header-param-models.md",
+        "header-params.md",
+        "body-multiple-params.md",
+        "header-params.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "t18",
+      "group": "natural",
+      "ms": 6.602,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "query-param-models.md",
+        "pgvector_tuning_guide.md",
+        "path-params-numeric-validations.md",
+        "query-param-models.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "t19",
+      "group": "natural",
+      "ms": 6.951,
+      "rerank": "disabled",
+      "top_sources": [
+        "static-files.md",
+        "bigger-applications.md",
+        "static-files.md",
+        "path-operation-configuration.md",
+        "schema-extra-example.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "t20",
+      "group": "natural",
+      "ms": 6.909,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "sql-databases.md",
+        "frontend.md",
+        "query-params-str-validations.md",
+        "extra-models.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "t21",
+      "group": "contrast",
+      "ms": 6.621,
+      "rerank": "disabled",
+      "top_sources": [
+        "pgvector_tuning_guide.md",
+        "response-model.md",
+        "response-model.md",
+        "fastapi_rag_architecture.md",
+        "body-fields.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    },
+    {
+      "mode": "hybrid",
+      "id": "t22",
+      "group": "contrast",
+      "ms": 6.629,
+      "rerank": "disabled",
+      "top_sources": [
+        "body.md",
+        "testing.md",
+        "body-multiple-params.md",
+        "body.md",
+        "body-multiple-params.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": 2
+    },
+    {
+      "mode": "hybrid",
+      "id": "t23",
+      "group": "contrast",
+      "ms": 6.611,
+      "rerank": "disabled",
+      "top_sources": [
+        "response-model.md",
+        "handling-errors.md",
+        "body-fields.md",
+        "testing.md",
+        "query-params-str-validations.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid",
+      "id": "t24",
+      "group": "contrast",
+      "ms": 6.643,
+      "rerank": "disabled",
+      "top_sources": [
+        "request-files.md",
+        "request-forms-and-files.md",
+        "request-files.md",
+        "request-files.md",
+        "request-forms.md"
+      ],
+      "source_rank": 2,
+      "evidence_rank": null
+    },
+    {
+      "mode": "hybrid",
+      "id": "t25",
+      "group": "contrast",
+      "ms": 6.317,
+      "rerank": "disabled",
+      "top_sources": [
+        "server-sent-events.md",
+        "path-params.md",
+        "cors.md",
+        "request-files.md",
+        "first-steps.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "postgres": "ok",
+    "pgvector_version": "1.0.0",
+    "redis": "ok",
+    "stale_documents": 0,
+    "documents": 45,
+    "chunks": 743,
+    "embedding_mode": "local_fallback",
+    "llm_mode": "local_fallback",
+    "rerank_mode": "disabled"
+  },
+  "local_refusals": [
+    {
+      "id": "t26",
+      "refused": true
+    },
+    {
+      "id": "t27",
+      "refused": false
+    },
+    {
+      "id": "t28",
+      "refused": true
+    },
+    {
+      "id": "t29",
+      "refused": true
+    },
+    {
+      "id": "t30",
+      "refused": true
+    }
+  ],
+  "uncached": {
+    "requests": 50,
+    "concurrency": 5,
+    "p95_ms": 100.05,
+    "requests_per_second": 162.3
+  },
+  "cache_hit": {
+    "requests": 50,
+    "concurrency": 5,
+    "p95_ms": 9.07,
+    "requests_per_second": 1049.5
+  }
+}

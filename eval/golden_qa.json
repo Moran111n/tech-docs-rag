@@ -1,0 +1,12 @@
+[
+  {"id": "q1", "query": "pgvector 里余弦距离用什么算子和索引？", "expected_sources": ["pgvector_tuning_guide.md"], "expected_keywords": ["vector_cosine_ops", "<=>"], "group": "original"},
+  {"id": "q2", "query": "HNSW ef_search 怎么调整召回率？", "expected_sources": ["pgvector_tuning_guide.md"], "expected_keywords": ["ef_search", "hnsw"], "group": "original"},
+  {"id": "q3", "query": "Redis 缓存怎么通过版本号 rag:kb_version 实现失效？", "expected_sources": ["fastapi_rag_architecture.md"], "expected_keywords": ["rag:kb_version", "缓存"], "group": "original"},
+  {"id": "q4", "query": "FastAPI 怎么配置 CORS 跨域 CORSMiddleware？", "expected_sources": ["cors.md"], "expected_keywords": ["CORSMiddleware", "allow_origins"], "group": "original"},
+  {"id": "q5", "query": "FastAPI 后台任务 BackgroundTasks 怎么使用？", "expected_sources": ["background-tasks.md"], "expected_keywords": ["BackgroundTasks", "add_task"], "group": "original"},
+  {"id": "q6", "query": "FastAPI 如何自定义 HTTPException 错误处理？", "expected_sources": ["handling-errors.md"], "expected_keywords": ["HTTPException", "raise"], "group": "original"},
+  {"id": "q7", "query": "FastAPI 上传文件 UploadFile 和 File 怎么写？", "expected_sources": ["request-files.md", "request-forms-and-files.md"], "expected_keywords": ["UploadFile"], "group": "original"},
+  {"id": "q8", "query": "FastAPI 中间件 middleware add_middleware 怎么拦截请求？", "expected_sources": ["middleware.md"], "expected_keywords": ["call_next", "middleware"], "group": "original"},
+  {"id": "q9", "query": "FastAPI 响应模型 response_model 怎么过滤返回字段？", "expected_sources": ["response-model.md"], "expected_keywords": ["response_model", "过滤"], "group": "original"},
+  {"id": "q10", "query": "FastAPI Server-Sent Events SSE 流式响应怎么实现？", "expected_sources": ["server-sent-events.md", "fastapi_rag_architecture.md"], "expected_keywords": ["text/event-stream"], "group": "original"}
+]

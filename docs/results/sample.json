@@ -1,0 +1,149 @@
+{
+  "health": {
+    "status": "ok",
+    "postgres": "ok",
+    "pgvector_version": "1.0.0",
+    "redis": "ok",
+    "stale_documents": 0,
+    "documents": 45,
+    "chunks": 743,
+    "embedding_mode": "openai",
+    "llm_mode": "openai",
+    "rerank_mode": "remote"
+  },
+  "rows": [
+    {
+      "id": "q1",
+      "query": "pgvector 里余弦距离用什么算子和索引？",
+      "stream": false,
+      "ms": 1845.67,
+      "rerank": "remote",
+      "sources": [
+        "pgvector_tuning_guide.md",
+        "fastapi_rag_architecture.md",
+        "pgvector_tuning_guide.md",
+        "01_quickstart.md.md",
+        "fastapi_rag_architecture.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1,
+      "refused": false,
+      "citation_ids": [
+        1,
+        1,
+        2
+      ],
+      "ids_valid": true,
+      "cited_evidence": true,
+      "terms_in_answer": true
+    },
+    {
+      "id": "zh_q8",
+      "query": "怎么在每次请求前后统一记录耗时",
+      "stream": true,
+      "ms": 3507.35,
+      "rerank": "remote",
+      "sources": [
+        "middleware.md",
+        "extra-data-types.md",
+        "sql-databases.md",
+        "body-multiple-params.md",
+        "middleware.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": null,
+      "refused": false,
+      "citation_ids": [
+        5,
+        1,
+        1,
+        5,
+        5,
+        5
+      ],
+      "ids_valid": true,
+      "cited_evidence": false,
+      "terms_in_answer": true
+    },
+    {
+      "id": "zh_q9",
+      "query": "怎么让接口返回用户信息时自动去掉密码字段",
+      "stream": false,
+      "ms": 3499.07,
+      "rerank": "remote",
+      "sources": [
+        "response-model.md",
+        "response-model.md",
+        "request-form-models.md",
+        "extra-models.md",
+        "sql-databases.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1,
+      "refused": false,
+      "citation_ids": [
+        1,
+        1,
+        4,
+        2,
+        5,
+        5
+      ],
+      "ids_valid": true,
+      "cited_evidence": true,
+      "terms_in_answer": true
+    },
+    {
+      "id": "t04",
+      "query": "StaticFiles 如何挂载到 /static 目录？",
+      "stream": true,
+      "ms": 2237.7,
+      "rerank": "remote",
+      "sources": [
+        "static-files.md",
+        "static-files.md",
+        "static-files.md",
+        "static-files.md",
+        "static-files.md"
+      ],
+      "source_rank": 1,
+      "evidence_rank": 1,
+      "refused": false,
+      "citation_ids": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5,
+        1,
+        4,
+        3
+      ],
+      "ids_valid": true,
+      "cited_evidence": true,
+      "terms_in_answer": true
+    },
+    {
+      "id": "t27",
+      "query": "如何在 Blender 中调整布料模拟的弯曲刚度？",
+      "stream": false,
+      "ms": 982.64,
+      "rerank": "remote",
+      "sources": [
+        "metadata.md",
+        "debugging.md",
+        "pgvector_tuning_guide.md",
+        "body.md",
+        "body-updates.md"
+      ],
+      "source_rank": null,
+      "evidence_rank": null,
+      "refused": true,
+      "citation_ids": [],
+      "ids_valid": false,
+      "cited_evidence": false,
+      "terms_in_answer": false
+    }
+  ]
+}

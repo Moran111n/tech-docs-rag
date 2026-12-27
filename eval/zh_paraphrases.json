@@ -1,0 +1,12 @@
+[
+  {"id": "zh_q1", "query": "向量库中计算余弦距离应该用哪个运算符和索引", "expected_sources": ["pgvector_tuning_guide.md"], "group": "paraphrase", "expected_keywords": ["vector_cosine_ops", "<=>"]},
+  {"id": "zh_q2", "query": "如何提高图索引查询的召回率", "expected_sources": ["pgvector_tuning_guide.md"], "group": "paraphrase", "expected_keywords": ["ef_search", "hnsw"]},
+  {"id": "zh_q3", "query": "知识库更新后如何让旧的问答缓存失效", "expected_sources": ["fastapi_rag_architecture.md"], "group": "paraphrase", "expected_keywords": ["rag:kb_version", "缓存"]},
+  {"id": "zh_q4", "query": "如何让浏览器允许不同域名的前端访问接口", "expected_sources": ["cors.md"], "group": "paraphrase", "expected_keywords": ["CORSMiddleware", "allow_origins"]},
+  {"id": "zh_q5", "query": "如何先向用户返回响应再在后台发送邮件", "expected_sources": ["background-tasks.md"], "group": "paraphrase", "expected_keywords": ["BackgroundTasks", "add_task"]},
+  {"id": "zh_q6", "query": "怎么自定义接口抛出异常时的错误响应", "expected_sources": ["handling-errors.md"], "group": "paraphrase", "expected_keywords": ["HTTPException", "raise"]},
+  {"id": "zh_q7", "query": "怎样接收用户上传的文件", "expected_sources": ["request-files.md", "request-forms-and-files.md"], "group": "paraphrase", "expected_keywords": ["UploadFile"]},
+  {"id": "zh_q8", "query": "怎么在每次请求前后统一记录耗时", "expected_sources": ["middleware.md"], "group": "paraphrase", "expected_keywords": ["call_next", "perf_counter"]},
+  {"id": "zh_q9", "query": "怎么让接口返回用户信息时自动去掉密码字段", "expected_sources": ["response-model.md"], "group": "paraphrase", "expected_keywords": ["密码", "UserOut"]},
+  {"id": "zh_q10", "query": "怎么让服务器持续向浏览器推送事件", "expected_sources": ["server-sent-events.md", "fastapi_rag_architecture.md"], "group": "paraphrase", "expected_keywords": ["text/event-stream"]}
+]
